@@ -1,4 +1,4 @@
-## Hi there 👋
+Hi there 👋, My name is Mehad and I am a computer science major at Virginia Tech!
 
 <!--
 **mehadabdi/mehadabdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
